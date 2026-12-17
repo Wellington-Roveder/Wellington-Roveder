@@ -2,71 +2,92 @@
 
 <img src="https://raw.githubusercontent.com/Wellington-Roveder/Wellington-Roveder/main/banner.svg" alt="Wellington Roveder, engenharia de IA com Python. Trajetória: automação, backend e engenharia de IA" width="100%" />
 
-<h1>Wellington Roveder | Desenvolvedor Python | Engenharia de IA | LLMs, Agentes e RAG | FastAPI</h1>
-
-<p>Estudante de Ciência da Computação (5º semestre, conclusão prevista para janeiro de 2029) e certificado AI Engineer for Developers Associate pela DataCamp.</p>
-
-<p>Desenvolvo em Python agentes com LLM e tool calling, RAG com embeddings e busca semântica, APIs com FastAPI e avaliação de agentes com testes e métricas.</p>
-
-<p>Comecei automatizando o fechamento de caixa de um restaurante, hoje em uso diário, avancei para o back-end com FastAPI e agora construo agentes de IA com avaliação e aprovação humana.</p>
-
-<p>Minha base de soft skills vem da operação: atendente desde 2018, treinador em 2021 e gerente de plantão desde 2021, liderando equipes em operação de alto movimento.</p>
-
-<p>Busco estágio ou vaga júnior em engenharia de IA ou desenvolvimento Python, a partir de fevereiro de 2027.</p>
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Inter&size=28&center=true&vCenter=true&width=850&height=100&color=E09870&duration=3500&pause=1000&lines=Wellington+Roveder;Desenvolvedor+Python;Engenharia+de+IA;LLMs%2C+Agentes+e+RAG;FastAPI" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?font=Inter&size=28&center=true&vCenter=true&width=850&height=100&color=A5745C&duration=3500&pause=1000&lines=Wellington+Roveder;Desenvolvedor+Python;Engenharia+de+IA;LLMs%2C+Agentes+e+RAG;FastAPI" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Inter&size=28&center=true&vCenter=true&width=850&height=100&color=E09870&duration=3500&pause=1000&lines=Wellington+Roveder;Desenvolvedor+Python;Engenharia+de+IA;LLMs%2C+Agentes+e+RAG;FastAPI" alt="Wellington Roveder | Desenvolvedor Python | Engenharia de IA | LLMs, Agentes e RAG | FastAPI" />
+  </picture>
+</h1>
 
 <p>
-  <a href="mailto:rovederwellington@gmail.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Gmail-140E0C?style=for-the-badge&logo=gmail&logoColor=E09870" />
-  <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Gmail-F8FAFC?style=for-the-badge&logo=gmail&logoColor=A5745C" />
-  <img src="https://img.shields.io/badge/Gmail-140E0C?style=for-the-badge&logo=gmail&logoColor=E09870" alt="Gmail" />
-</picture></a>
-  <a href="https://www.linkedin.com/in/wellington-roveder/" target="_blank"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-140E0C?style=for-the-badge&logo=linkedin&logoColor=E09870" />
-  <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LinkedIn-F8FAFC?style=for-the-badge&logo=linkedin&logoColor=A5745C" />
-  <img src="https://img.shields.io/badge/LinkedIn-140E0C?style=for-the-badge&logo=linkedin&logoColor=E09870" alt="LinkedIn" />
-</picture></a>
-  <a href="https://wellington-roveder.github.io/portifolio-Wellington-Roveder/" target="_blank"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portf%C3%B3lio-140E0C?style=for-the-badge&logo=githubpages&logoColor=E09870" />
-  <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Portf%C3%B3lio-F8FAFC?style=for-the-badge&logo=githubpages&logoColor=A5745C" />
-  <img src="https://img.shields.io/badge/Portf%C3%B3lio-140E0C?style=for-the-badge&logo=githubpages&logoColor=E09870" alt="Portfólio" />
-</picture></a>
-  <a href="https://www.wellingtonroveder.dev" target="_blank"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portf%C3%B3lio_interativo-140E0C?style=for-the-badge&logo=nextdotjs&logoColor=E09870" />
-  <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Portf%C3%B3lio_interativo-F8FAFC?style=for-the-badge&logo=nextdotjs&logoColor=A5745C" />
-  <img src="https://img.shields.io/badge/Portf%C3%B3lio_interativo-140E0C?style=for-the-badge&logo=nextdotjs&logoColor=E09870" alt="Portfólio interativo" />
-</picture></a>
-  <a href="https://learn.microsoft.com/api/credentials/share/en-us/WellingtonDaniloRoveder-4131/B02AE92A072FD515?sharingId=A5585B6CBA90CF9" target="_blank"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub_Foundations-140E0C?style=for-the-badge&logo=github&logoColor=E09870" />
-  <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/GitHub_Foundations-F8FAFC?style=for-the-badge&logo=github&logoColor=A5745C" />
-  <img src="https://img.shields.io/badge/GitHub_Foundations-140E0C?style=for-the-badge&logo=github&logoColor=E09870" alt="Certificação GitHub Foundations" />
-</picture></a>
+  Estudante de Ciência da Computação (5º semestre, conclusão prevista para janeiro de 2029) e certificado AI Engineer for Developers Associate pela DataCamp.<br />
+  Desenvolvo em Python agentes com LLM e tool calling, RAG com embeddings e busca semântica, APIs com FastAPI e avaliação de agentes com testes e métricas.<br />
+  Comecei automatizando o fechamento de caixa de um restaurante, hoje em uso diário, avancei para o back-end com FastAPI e agora construo agentes de IA com avaliação e aprovação humana.<br />
+  Minha base de soft skills vem da operação: atendente desde 2018, treinador em 2021 e gerente de plantão desde 2021, liderando equipes em operação de alto movimento.<br />
+  Busco estágio ou vaga júnior em engenharia de IA ou desenvolvimento Python, a partir de fevereiro de 2027.
 </p>
 
-<sub>São José dos Campos, SP · Disponível para estágio de 30 horas semanais: remoto, híbrido ou presencial em SJC</sub>
+<p>
+  <a href="mailto:rovederwellington@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Gmail-140E0C?style=for-the-badge&logo=gmail&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Gmail-F8FAFC?style=for-the-badge&logo=gmail&logoColor=A5745C" /><img src="https://img.shields.io/badge/Gmail-140E0C?style=for-the-badge&logo=gmail&logoColor=E09870" alt="Gmail" /></picture></a>
+  <a href="https://www.linkedin.com/in/wellington-roveder/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-140E0C?style=for-the-badge&logo=linkedin&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LinkedIn-F8FAFC?style=for-the-badge&logo=linkedin&logoColor=A5745C" /><img src="https://img.shields.io/badge/LinkedIn-140E0C?style=for-the-badge&logo=linkedin&logoColor=E09870" alt="LinkedIn" /></picture></a>
+  <a href="https://wellington-roveder.github.io/portifolio-Wellington-Roveder/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portf%C3%B3lio-140E0C?style=for-the-badge&logo=githubpages&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Portf%C3%B3lio-F8FAFC?style=for-the-badge&logo=githubpages&logoColor=A5745C" /><img src="https://img.shields.io/badge/Portf%C3%B3lio-140E0C?style=for-the-badge&logo=githubpages&logoColor=E09870" alt="Portfólio" /></picture></a>
+  <a href="https://www.wellingtonroveder.dev" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portf%C3%B3lio_interativo-140E0C?style=for-the-badge&logo=nextdotjs&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Portf%C3%B3lio_interativo-F8FAFC?style=for-the-badge&logo=nextdotjs&logoColor=A5745C" /><img src="https://img.shields.io/badge/Portf%C3%B3lio_interativo-140E0C?style=for-the-badge&logo=nextdotjs&logoColor=E09870" alt="Portfólio interativo" /></picture></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/WellingtonDaniloRoveder-4131/B02AE92A072FD515?sharingId=A5585B6CBA90CF9" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub_Foundations-140E0C?style=for-the-badge&logo=github&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/GitHub_Foundations-F8FAFC?style=for-the-badge&logo=github&logoColor=A5745C" /><img src="https://img.shields.io/badge/GitHub_Foundations-140E0C?style=for-the-badge&logo=github&logoColor=E09870" alt="Certificação GitHub Foundations" /></picture></a>
+</p>
+
+<sub>São José dos Campos, SP &nbsp;·&nbsp; Disponível para estágio de 30 horas semanais: remoto, híbrido ou presencial em SJC</sub>
 
 </div>
 
 <h2 align="center">Projetos em destaque</h2>
 
-### Vetou — API de confiança entre agentes pessoais e negócios (em desenvolvimento)
-
-Integra agentes pessoais a negócios transformando conversa em intenção estruturada, com aprovação humana antes de executar e trilha auditável de cada decisão. Fundação em construção, código fechado para demonstração, com entrega assumida antes das candidaturas em fevereiro de 2027.
-
-### [ReservaBot — Agente de reservas para restaurante](https://github.com/Wellington-Roveder/ReservaBot)
-
-Agente que cria, consulta e cancela reservas por linguagem natural. Um roteador semântico local (embeddings) filtra mensagens fora do escopo antes de chamar o LLM, que opera as reservas via tool calling. Registra tokens, custo estimado e tempo das ferramentas. SQLite, Streamlit, Pytest e CI. [Ver demo](https://reservas-wellingtonroveder.streamlit.app/)
-
-### [Assistente de perguntas em PDFs com RAG](https://github.com/Wellington-Roveder/assistente-rag-pdfs)
-
-Pipeline em Python que lê PDFs, divide em trechos com sobreposição, indexa no ChromaDB e retorna os 3 trechos mais parecidos, com arquivo, página e distância. Respostas com modelo local via Ollama apenas com base nos trechos, citando arquivo e página e recusando quando a resposta não está no documento. Testes com Pytest.
-
-### [Agente de Simulação Tributária — RTC](https://github.com/Wellington-Roveder/agente-simulacao-rtc)
-
-Agente conversacional com FastAPI, Next.js, Redis e Docker em que o LLM orquestra ferramentas via tool calling, sem calcular tributos por conta própria. Busca vetorial com embeddings, confirmação humana antes de simular, mascaramento de dados pessoais e suíte de evals com 58 casos em 8 categorias.
-
-### FechaBot — Automação e SaaS para restaurante
-
-Automação em Python e Pandas que reduziu o fechamento de caixa de cerca de 20 minutos para 30 segundos, em uso diário pelo cliente. Evolução para SaaS multi-tenant com FastAPI, PostgreSQL, Redis e Celery, assistente com Claude API e 66 testes automatizados em CI. Código do SaaS privado, documentação pública no [fechabot-case-study](https://github.com/Wellington-Roveder/fechabot-case-study). [FechaBot-MVP](https://github.com/Wellington-Roveder/FechaBot-MVP)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">Vetou — API de confiança entre agentes pessoais e negócios</h3>
+      <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Em_desenvolvimento-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Em_desenvolvimento-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/Em_desenvolvimento-140E0C?style=flat-square" alt="Em desenvolvimento" /></picture></p>
+      <p>Integra agentes pessoais a negócios transformando conversa em intenção estruturada, com aprovação humana antes de executar e trilha auditável de cada decisão. Fundação em construção, código fechado para demonstração, com entrega assumida antes das candidaturas em fevereiro de 2027.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Wellington-Roveder/ReservaBot"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Wellington-Roveder&repo=ReservaBot&show_owner=false&description_lines_count=2&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&icon_color=E09870&border_color=2C211C" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Wellington-Roveder&repo=ReservaBot&show_owner=false&description_lines_count=2&bg_color=F8FAFC&title_color=A5745C&text_color=334155&icon_color=A5745C&border_color=E2E8F0" /><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Wellington-Roveder&repo=ReservaBot&show_owner=false&description_lines_count=2&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&icon_color=E09870&border_color=2C211C" alt="Repositório ReservaBot" /></picture></a>
+      <p><strong>ReservaBot — Agente de reservas para restaurante.</strong> Agente que cria, consulta e cancela reservas por linguagem natural. Um roteador semântico local (embeddings) filtra mensagens fora do escopo antes de chamar o LLM, que opera as reservas via tool calling. Registra tokens, custo estimado e tempo das ferramentas. SQLite, Streamlit, Pytest e CI. <a href="https://reservas-wellingtonroveder.streamlit.app/">Ver demo</a></p>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-140E0C?style=flat-square&logo=python&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Python-F8FAFC?style=flat-square&logo=python&logoColor=A5745C" /><img src="https://img.shields.io/badge/Python-140E0C?style=flat-square&logo=python&logoColor=E09870" alt="Python" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LLM_Tool_Calling-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LLM_Tool_Calling-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/LLM_Tool_Calling-140E0C?style=flat-square" alt="LLM Tool Calling" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Embeddings-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Embeddings-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/Embeddings-140E0C?style=flat-square" alt="Embeddings" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Streamlit-140E0C?style=flat-square&logo=streamlit&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Streamlit-F8FAFC?style=flat-square&logo=streamlit&logoColor=A5745C" /><img src="https://img.shields.io/badge/Streamlit-140E0C?style=flat-square&logo=streamlit&logoColor=E09870" alt="Streamlit" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/SQLite-140E0C?style=flat-square&logo=sqlite&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/SQLite-F8FAFC?style=flat-square&logo=sqlite&logoColor=A5745C" /><img src="https://img.shields.io/badge/SQLite-140E0C?style=flat-square&logo=sqlite&logoColor=E09870" alt="SQLite" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Pytest-140E0C?style=flat-square&logo=pytest&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Pytest-F8FAFC?style=flat-square&logo=pytest&logoColor=A5745C" /><img src="https://img.shields.io/badge/Pytest-140E0C?style=flat-square&logo=pytest&logoColor=E09870" alt="Pytest" /></picture>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Wellington-Roveder/assistente-rag-pdfs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Wellington-Roveder&repo=assistente-rag-pdfs&show_owner=false&description_lines_count=2&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&icon_color=E09870&border_color=2C211C" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Wellington-Roveder&repo=assistente-rag-pdfs&show_owner=false&description_lines_count=2&bg_color=F8FAFC&title_color=A5745C&text_color=334155&icon_color=A5745C&border_color=E2E8F0" /><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Wellington-Roveder&repo=assistente-rag-pdfs&show_owner=false&description_lines_count=2&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&icon_color=E09870&border_color=2C211C" alt="Repositório assistente-rag-pdfs" /></picture></a>
+      <p><strong>Assistente de perguntas em PDFs com RAG.</strong> Pipeline em Python que lê PDFs, divide em trechos com sobreposição, indexa no ChromaDB e retorna os 3 trechos mais parecidos, com arquivo, página e distância. Respostas com modelo local via Ollama apenas com base nos trechos, citando arquivo e página e recusando quando a resposta não está no documento. Testes com Pytest.</p>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-140E0C?style=flat-square&logo=python&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Python-F8FAFC?style=flat-square&logo=python&logoColor=A5745C" /><img src="https://img.shields.io/badge/Python-140E0C?style=flat-square&logo=python&logoColor=E09870" alt="Python" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/RAG-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/RAG-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/RAG-140E0C?style=flat-square" alt="RAG" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/ChromaDB-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/ChromaDB-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/ChromaDB-140E0C?style=flat-square" alt="ChromaDB" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Ollama-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Ollama-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/Ollama-140E0C?style=flat-square" alt="Ollama" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Pytest-140E0C?style=flat-square&logo=pytest&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Pytest-F8FAFC?style=flat-square&logo=pytest&logoColor=A5745C" /><img src="https://img.shields.io/badge/Pytest-140E0C?style=flat-square&logo=pytest&logoColor=E09870" alt="Pytest" /></picture>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Wellington-Roveder/agente-simulacao-rtc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Wellington-Roveder&repo=agente-simulacao-rtc&show_owner=false&description_lines_count=2&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&icon_color=E09870&border_color=2C211C" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Wellington-Roveder&repo=agente-simulacao-rtc&show_owner=false&description_lines_count=2&bg_color=F8FAFC&title_color=A5745C&text_color=334155&icon_color=A5745C&border_color=E2E8F0" /><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Wellington-Roveder&repo=agente-simulacao-rtc&show_owner=false&description_lines_count=2&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&icon_color=E09870&border_color=2C211C" alt="Repositório agente-simulacao-rtc" /></picture></a>
+      <p><strong>Agente de Simulação Tributária — RTC.</strong> Agente conversacional com FastAPI, Next.js, Redis e Docker em que o LLM orquestra ferramentas via tool calling, sem calcular tributos por conta própria. Busca vetorial com embeddings, confirmação humana antes de simular, mascaramento de dados pessoais e suíte de evals com 58 casos em 8 categorias.</p>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/FastAPI-140E0C?style=flat-square&logo=fastapi&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/FastAPI-F8FAFC?style=flat-square&logo=fastapi&logoColor=A5745C" /><img src="https://img.shields.io/badge/FastAPI-140E0C?style=flat-square&logo=fastapi&logoColor=E09870" alt="FastAPI" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LLM_Tool_Calling-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LLM_Tool_Calling-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/LLM_Tool_Calling-140E0C?style=flat-square" alt="LLM Tool Calling" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Embeddings-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Embeddings-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/Embeddings-140E0C?style=flat-square" alt="Embeddings" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Redis-140E0C?style=flat-square&logo=redis&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Redis-F8FAFC?style=flat-square&logo=redis&logoColor=A5745C" /><img src="https://img.shields.io/badge/Redis-140E0C?style=flat-square&logo=redis&logoColor=E09870" alt="Redis" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Docker-140E0C?style=flat-square&logo=docker&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Docker-F8FAFC?style=flat-square&logo=docker&logoColor=A5745C" /><img src="https://img.shields.io/badge/Docker-140E0C?style=flat-square&logo=docker&logoColor=E09870" alt="Docker" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Evals-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Evals-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/Evals-140E0C?style=flat-square" alt="Evals" /></picture>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <p align="center">
+        <a href="https://github.com/Wellington-Roveder/FechaBot-MVP"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Wellington-Roveder&repo=FechaBot-MVP&show_owner=false&description_lines_count=2&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&icon_color=E09870&border_color=2C211C" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Wellington-Roveder&repo=FechaBot-MVP&show_owner=false&description_lines_count=2&bg_color=F8FAFC&title_color=A5745C&text_color=334155&icon_color=A5745C&border_color=E2E8F0" /><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Wellington-Roveder&repo=FechaBot-MVP&show_owner=false&description_lines_count=2&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&icon_color=E09870&border_color=2C211C" alt="Repositório FechaBot-MVP" /></picture></a>
+        <a href="https://github.com/Wellington-Roveder/fechabot-case-study"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Wellington-Roveder&repo=fechabot-case-study&show_owner=false&description_lines_count=2&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&icon_color=E09870&border_color=2C211C" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Wellington-Roveder&repo=fechabot-case-study&show_owner=false&description_lines_count=2&bg_color=F8FAFC&title_color=A5745C&text_color=334155&icon_color=A5745C&border_color=E2E8F0" /><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Wellington-Roveder&repo=fechabot-case-study&show_owner=false&description_lines_count=2&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&icon_color=E09870&border_color=2C211C" alt="Repositório fechabot-case-study" /></picture></a>
+      </p>
+      <p><strong>FechaBot — Automação e SaaS para restaurante.</strong> Automação em Python e Pandas que reduziu o fechamento de caixa de cerca de 20 minutos para 30 segundos, em uso diário pelo cliente. Evolução para SaaS multi-tenant com FastAPI, PostgreSQL, Redis e Celery, assistente com Claude API e 66 testes automatizados em CI. Código do SaaS privado, documentação pública no <a href="https://github.com/Wellington-Roveder/fechabot-case-study">fechabot-case-study</a>. <a href="https://github.com/Wellington-Roveder/FechaBot-MVP">FechaBot-MVP</a></p>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-140E0C?style=flat-square&logo=python&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Python-F8FAFC?style=flat-square&logo=python&logoColor=A5745C" /><img src="https://img.shields.io/badge/Python-140E0C?style=flat-square&logo=python&logoColor=E09870" alt="Python" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Pandas-140E0C?style=flat-square&logo=pandas&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Pandas-F8FAFC?style=flat-square&logo=pandas&logoColor=A5745C" /><img src="https://img.shields.io/badge/Pandas-140E0C?style=flat-square&logo=pandas&logoColor=E09870" alt="Pandas" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/FastAPI-140E0C?style=flat-square&logo=fastapi&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/FastAPI-F8FAFC?style=flat-square&logo=fastapi&logoColor=A5745C" /><img src="https://img.shields.io/badge/FastAPI-140E0C?style=flat-square&logo=fastapi&logoColor=E09870" alt="FastAPI" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PostgreSQL-140E0C?style=flat-square&logo=postgresql&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/PostgreSQL-F8FAFC?style=flat-square&logo=postgresql&logoColor=A5745C" /><img src="https://img.shields.io/badge/PostgreSQL-140E0C?style=flat-square&logo=postgresql&logoColor=E09870" alt="PostgreSQL" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Redis-140E0C?style=flat-square&logo=redis&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Redis-F8FAFC?style=flat-square&logo=redis&logoColor=A5745C" /><img src="https://img.shields.io/badge/Redis-140E0C?style=flat-square&logo=redis&logoColor=E09870" alt="Redis" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Celery-140E0C?style=flat-square&logo=celery&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Celery-F8FAFC?style=flat-square&logo=celery&logoColor=A5745C" /><img src="https://img.shields.io/badge/Celery-140E0C?style=flat-square&logo=celery&logoColor=E09870" alt="Celery" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Claude_API-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Claude_API-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/Claude_API-140E0C?style=flat-square" alt="Claude API" /></picture>
+    </td>
+  </tr>
+</table>
 
 <h2 align="center">Avaliações do ReservaBot</h2>
 
@@ -89,47 +110,67 @@ Automação em Python e Pandas que reduziu o fechamento de caixa de cerca de 20 
 
 <h2 align="center">Habilidades</h2>
 
-**IA:** LLMs, tool calling, agentes, RAG, embeddings, busca semântica, evals, Ollama, Claude API
-
-**Back-end:** Python, FastAPI, APIs REST, Celery
-
-**Dados:** PostgreSQL, SQLite, Redis, ChromaDB, Pandas
-
-**Testes e ferramentas:** Pytest, Docker, Git, CI, Streamlit
+<p align="center"><strong>IA</strong><br />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LLMs-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LLMs-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/LLMs-140E0C?style=flat-square" alt="LLMs" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Tool_Calling-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Tool_Calling-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/Tool_Calling-140E0C?style=flat-square" alt="tool calling" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Agentes-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Agentes-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/Agentes-140E0C?style=flat-square" alt="agentes" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/RAG-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/RAG-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/RAG-140E0C?style=flat-square" alt="RAG" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Embeddings-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Embeddings-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/Embeddings-140E0C?style=flat-square" alt="embeddings" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Busca_sem%C3%A2ntica-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Busca_sem%C3%A2ntica-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/Busca_sem%C3%A2ntica-140E0C?style=flat-square" alt="busca semântica" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Evals-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Evals-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/Evals-140E0C?style=flat-square" alt="evals" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Ollama-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Ollama-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/Ollama-140E0C?style=flat-square" alt="Ollama" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Claude_API-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Claude_API-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/Claude_API-140E0C?style=flat-square" alt="Claude API" /></picture>
+</p>
+<p align="center"><strong>Back-end</strong><br />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-140E0C?style=flat-square&logo=python&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Python-F8FAFC?style=flat-square&logo=python&logoColor=A5745C" /><img src="https://img.shields.io/badge/Python-140E0C?style=flat-square&logo=python&logoColor=E09870" alt="Python" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/FastAPI-140E0C?style=flat-square&logo=fastapi&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/FastAPI-F8FAFC?style=flat-square&logo=fastapi&logoColor=A5745C" /><img src="https://img.shields.io/badge/FastAPI-140E0C?style=flat-square&logo=fastapi&logoColor=E09870" alt="FastAPI" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/APIs_REST-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/APIs_REST-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/APIs_REST-140E0C?style=flat-square" alt="APIs REST" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Celery-140E0C?style=flat-square&logo=celery&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Celery-F8FAFC?style=flat-square&logo=celery&logoColor=A5745C" /><img src="https://img.shields.io/badge/Celery-140E0C?style=flat-square&logo=celery&logoColor=E09870" alt="Celery" /></picture>
+</p>
+<p align="center"><strong>Dados</strong><br />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PostgreSQL-140E0C?style=flat-square&logo=postgresql&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/PostgreSQL-F8FAFC?style=flat-square&logo=postgresql&logoColor=A5745C" /><img src="https://img.shields.io/badge/PostgreSQL-140E0C?style=flat-square&logo=postgresql&logoColor=E09870" alt="PostgreSQL" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/SQLite-140E0C?style=flat-square&logo=sqlite&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/SQLite-F8FAFC?style=flat-square&logo=sqlite&logoColor=A5745C" /><img src="https://img.shields.io/badge/SQLite-140E0C?style=flat-square&logo=sqlite&logoColor=E09870" alt="SQLite" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Redis-140E0C?style=flat-square&logo=redis&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Redis-F8FAFC?style=flat-square&logo=redis&logoColor=A5745C" /><img src="https://img.shields.io/badge/Redis-140E0C?style=flat-square&logo=redis&logoColor=E09870" alt="Redis" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/ChromaDB-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/ChromaDB-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/ChromaDB-140E0C?style=flat-square" alt="ChromaDB" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Pandas-140E0C?style=flat-square&logo=pandas&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Pandas-F8FAFC?style=flat-square&logo=pandas&logoColor=A5745C" /><img src="https://img.shields.io/badge/Pandas-140E0C?style=flat-square&logo=pandas&logoColor=E09870" alt="Pandas" /></picture>
+</p>
+<p align="center"><strong>Testes e ferramentas</strong><br />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Pytest-140E0C?style=flat-square&logo=pytest&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Pytest-F8FAFC?style=flat-square&logo=pytest&logoColor=A5745C" /><img src="https://img.shields.io/badge/Pytest-140E0C?style=flat-square&logo=pytest&logoColor=E09870" alt="Pytest" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Docker-140E0C?style=flat-square&logo=docker&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Docker-F8FAFC?style=flat-square&logo=docker&logoColor=A5745C" /><img src="https://img.shields.io/badge/Docker-140E0C?style=flat-square&logo=docker&logoColor=E09870" alt="Docker" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Git-140E0C?style=flat-square&logo=git&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Git-F8FAFC?style=flat-square&logo=git&logoColor=A5745C" /><img src="https://img.shields.io/badge/Git-140E0C?style=flat-square&logo=git&logoColor=E09870" alt="Git" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/CI-140E0C?style=flat-square" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/CI-F8FAFC?style=flat-square" /><img src="https://img.shields.io/badge/CI-140E0C?style=flat-square" alt="CI" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Streamlit-140E0C?style=flat-square&logo=streamlit&logoColor=E09870" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Streamlit-F8FAFC?style=flat-square&logo=streamlit&logoColor=A5745C" /><img src="https://img.shields.io/badge/Streamlit-140E0C?style=flat-square&logo=streamlit&logoColor=E09870" alt="Streamlit" /></picture>
+</p>
 
 <h2 align="center">Formação e certificações</h2>
 
-- Ciência da Computação — Centro Universitário Anhanguera Pitágoras Ampli, 5º semestre, conclusão prevista para janeiro de 2029
-- AI Engineer for Developers Associate — DataCamp (2026)
-- [Python Developer Certification — freeCodeCamp (2026)](https://freecodecamp.org/certification/wellingtonroveder/python-v9)
-- [GitHub Foundations](https://learn.microsoft.com/api/credentials/share/en-us/WellingtonDaniloRoveder-4131/B02AE92A072FD515?sharingId=A5585B6CBA90CF9)
+<p align="center">
+  Ciência da Computação — Centro Universitário Anhanguera Pitágoras Ampli, 5º semestre, conclusão prevista para janeiro de 2029<br />
+  AI Engineer for Developers Associate — DataCamp (2026)<br />
+  <a href="https://freecodecamp.org/certification/wellingtonroveder/python-v9">Python Developer Certification — freeCodeCamp (2026)</a><br />
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/WellingtonDaniloRoveder-4131/B02AE92A072FD515?sharingId=A5585B6CBA90CF9">GitHub Foundations</a>
+</p>
 
 <h2 align="center">Outros projetos</h2>
 
-### [Audioguia Cultural SJC](https://github.com/Wellington-Roveder/audioguia-cultural-sjc)
-
-Plataforma web para exposições culturais, com QR Code por obra, texto, áudio, audiodescrição e Libras. MVP publicado, com 126 testes automatizados.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Wellington-Roveder/audioguia-cultural-sjc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Wellington-Roveder&repo=audioguia-cultural-sjc&show_owner=false&description_lines_count=2&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&icon_color=E09870&border_color=2C211C" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Wellington-Roveder&repo=audioguia-cultural-sjc&show_owner=false&description_lines_count=2&bg_color=F8FAFC&title_color=A5745C&text_color=334155&icon_color=A5745C&border_color=E2E8F0" /><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Wellington-Roveder&repo=audioguia-cultural-sjc&show_owner=false&description_lines_count=2&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&icon_color=E09870&border_color=2C211C" alt="Repositório audioguia-cultural-sjc" /></picture></a>
+      <p><strong>Audioguia Cultural SJC.</strong> Plataforma web para exposições culturais, com QR Code por obra, texto, áudio, audiodescrição e Libras. MVP publicado, com 126 testes automatizados.</p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
 
 <h2 align="center">Métricas</h2>
 
 <p align="center">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Wellington-Roveder&show_icons=true&count_private=true&hide_border=false&locale=pt-br&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&icon_color=E09870&border_color=2C211C" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Wellington-Roveder&show_icons=true&count_private=true&hide_border=false&locale=pt-br&bg_color=F8FAFC&title_color=A5745C&text_color=334155&icon_color=A5745C&border_color=E2E8F0" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Wellington-Roveder&show_icons=true&count_private=true&hide_border=false&locale=pt-br&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&icon_color=E09870&border_color=2C211C" alt="Estatísticas do GitHub" />
-</picture>
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Wellington-Roveder&layout=compact&langs_count=6&hide=css%2Chtml&locale=pt-br&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&border_color=2C211C" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Wellington-Roveder&layout=compact&langs_count=6&hide=css%2Chtml&locale=pt-br&bg_color=F8FAFC&title_color=A5745C&text_color=334155&border_color=E2E8F0" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wellington-Roveder&layout=compact&langs_count=6&hide=css%2Chtml&locale=pt-br&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&border_color=2C211C" alt="Linguagens mais usadas" />
-</picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Wellington-Roveder&show_icons=true&count_private=true&hide_border=false&locale=pt-br&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&icon_color=E09870&border_color=2C211C" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Wellington-Roveder&show_icons=true&count_private=true&hide_border=false&locale=pt-br&bg_color=F8FAFC&title_color=A5745C&text_color=334155&icon_color=A5745C&border_color=E2E8F0" /><img width="49%" src="https://github-readme-stats.vercel.app/api?username=Wellington-Roveder&show_icons=true&count_private=true&hide_border=false&locale=pt-br&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&icon_color=E09870&border_color=2C211C" alt="Estatísticas do GitHub" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Wellington-Roveder&layout=compact&langs_count=6&hide=css%2Chtml&locale=pt-br&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&border_color=2C211C" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Wellington-Roveder&layout=compact&langs_count=6&hide=css%2Chtml&locale=pt-br&bg_color=F8FAFC&title_color=A5745C&text_color=334155&border_color=E2E8F0" /><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wellington-Roveder&layout=compact&langs_count=6&hide=css%2Chtml&locale=pt-br&bg_color=140E0C&title_color=E09870&text_color=F0E4DC&border_color=2C211C" alt="Linguagens mais usadas" /></picture>
 </p>
 <p align="center">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Wellington-Roveder&locale=pt_BR&background=140E0C&ring=E09870&fire=E09870&currStreakNum=FBF6F2&sideNums=FBF6F2&currStreakLabel=E09870&sideLabels=F0E4DC&dates=B5A093&border=2C211C" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Wellington-Roveder&locale=pt_BR&background=F8FAFC&ring=A5745C&fire=A5745C&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=A5745C&sideLabels=334155&dates=64748B&border=E2E8F0" />
-  <img width="98%" src="https://streak-stats.demolab.com/?user=Wellington-Roveder&locale=pt_BR&background=140E0C&ring=E09870&fire=E09870&currStreakNum=FBF6F2&sideNums=FBF6F2&currStreakLabel=E09870&sideLabels=F0E4DC&dates=B5A093&border=2C211C" alt="Sequência de contribuições" />
-</picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Wellington-Roveder&locale=pt_BR&background=140E0C&ring=E09870&fire=E09870&currStreakNum=FBF6F2&sideNums=FBF6F2&currStreakLabel=E09870&sideLabels=F0E4DC&dates=B5A093&border=2C211C" /><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Wellington-Roveder&locale=pt_BR&background=F8FAFC&ring=A5745C&fire=A5745C&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=A5745C&sideLabels=334155&dates=64748B&border=E2E8F0" /><img width="98%" src="https://streak-stats.demolab.com/?user=Wellington-Roveder&locale=pt_BR&background=140E0C&ring=E09870&fire=E09870&currStreakNum=FBF6F2&sideNums=FBF6F2&currStreakLabel=E09870&sideLabels=F0E4DC&dates=B5A093&border=2C211C" alt="Sequência de contribuições" /></picture>
 </p>
 
 <h2 align="center">Contribuições</h2>
